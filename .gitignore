@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Generated outputs (transcripts/corpus/isolated vocals)
+outputs/
+corpus/
+*.vocals.wav
+
+# Models & venvs live OUTSIDE the repo (see setup.sh) — never commit them
+models_dl/
+*.ct2/
+*.bin
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Scratch
+*.log
+scratch/
+tmp/
